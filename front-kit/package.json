@@ -1,0 +1,33 @@
+{
+  "name": "front-kit",
+  "version": "0.1.0",
+  "description": "Frontend scaffolding CLI tool for React, Next.js, and Expo",
+  "type": "module",
+  "bin": {
+    "front-kit": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "cli",
+    "scaffold",
+    "react",
+    "nextjs",
+    "expo",
+    "monorepo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@clack/prompts": "^0.7.0",
+    "picocolors": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0"
+  }
+}
