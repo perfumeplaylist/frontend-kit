@@ -1,0 +1,20 @@
+# Lefthook configuration
+# https://github.com/evilmartians/lefthook
+
+pre-commit:
+  parallel: true
+  commands:
+    lint:
+      glob: "*.{js,jsx,ts,tsx}"
+      run: eslint --fix {staged_files}
+      stage_fixed: true
+
+    format:
+      glob: "*.{js,jsx,ts,tsx,json,md,css}"
+      run: prettier --write {staged_files}
+      stage_fixed: true
+
+pre-push:
+  commands:
+    type-check:
+      run: pnpm type-check
